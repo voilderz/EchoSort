@@ -4,19 +4,45 @@
 
 EchoSort, hareketli banttaki parçaların yüksekliğini tek bir HC-SR04 sensörüyle ayırt eder. ESP32, her geçişte aldığı mesafe ölçümlerini işler ve Edge Impulse modelini kart üzerinde çalıştırır. Bant çıkışındaki MG90S servo, küçük parçayı **sağ hazneye**, büyük parçayı **sol hazneye** yönlendirir. Yönler bandın ilerleme yönüne göredir.
 
-![Turkuaz küp ve turuncu prizmanın sensör altından geçişi ve servo kapakla iki hazneye ayrılması](docs/media/sorting-demo.gif)
+<img src="docs/media/sorting-demo.gif" width="960" alt="Konveyör küçük küpü sağ hazneye, büyük prizmayı sol hazneye yönlendiriyor.">
 
 *FreeCAD montajından hazırlanan animasyonda turkuaz küp 1 cm, turuncu prizma 2 cm yüksekliğindedir.*
 
-## Bir parça banttan geçerken
+## Edge AI araştırması
 
-1. **Algılama.** HC-SR04 her 65 ms'de bir bandı ölçer. İki yakın ölçüm bir geçişi başlatır. ESP32, ilk algılamadan itibaren 2 saniyelik pencerede en kısa geçerli mesafeyi saklar. Böylece karar tek bir anlık okumaya bağlı kalmaz.
-2. **Sınıflandırma.** Sensör bandın üstünde olduğu için yüksek parça sensöre daha çok yaklaşır. Model, geçişin en kısa mesafesini santimetre cinsinden alır ve iki sınıf için skor üretir. ESP32 yön kararını ilk algılama zamanıyla birlikte sıraya ekler.
-3. **Ayırma.** Bu prototipte sensörden kapağa yolculuk yaklaşık 3 saniye sürer. Kapak beklenen varıştan 300 ms önce harekete başlar. Tek parça geçişinde varıştan 4 saniye sonra düz konumuna döner. Arka arkaya ters yön gerektiren parçalar çok yakınsa yazılım seri monitöre uyarı yazar.
+### İlk deneme · Üç sınıflı sinir ağı
+
+HC-SR04’ün mesafe ölçümleri 15 Hz hızında Edge Impulse’a aktarıldı. İlk denemede üç özellik kullanan sinir ağı her ölçüm penceresini **boş bant**, **küçük parça** veya **büyük parça** olarak sınıflandırdı. INT8 modelin doğrulama doğruluğu **%64,6** oldu. Ancak kapağın nasıl davranacağını anlamak için sınıfları ayrı incelemek gerekiyordu.
+
+| Gerçek sınıf | Doğru tanınma | Ayırıcı açısından sonuç |
+| --- | ---: | --- |
+| Boş bant | %100 | Doğrulamadaki boş bant pencerelerinin tamamı tanındı. |
+| Küçük parça | %44,4 | Küçük parça pencerelerinin %55,6’sı boş bant sayıldı. |
+| Büyük parça | %0 | Büyük parça pencerelerinin %91,7’si küçük parça sayıldı. Bu karar kapağı ters yöne gönderirdi. |
+
+![Edge Impulse Studio’da ilk denemenin INT8 doğrulama sonuçları, karışıklık matrisi ve özellik dağılımı](docs/media/edge-impulse-dogrulama.png)
+
+### İkinci deneme · Her parça geçişi için tek karar
+
+Bir küp sensörün altına girerken, tam altındayken ve çıkarken farklı mesafeler ölçülüyor. Bant da hareket sırasında esniyor. İkinci denemede sınıflandırma birimi **bir parçanın bütün geçişi** olarak seçildi. Sensör yukarıdan baktığı için parçanın üst yüzeyine en çok yaklaştığı an, parça yüksekliği hakkında bilgi taşıyor.
+
+ESP32 iki yakın ölçümle geçişi başlatıyor. İlk algılamadan itibaren **2 saniye** boyunca **1,80 cm ≤ mesafe < 3,75 cm** aralığındaki en küçük değeri saklıyor. Bu tek özellik (`min_cm`), iki çıkışlı ONNX modelini besliyor. Modelin karar sınırı **2,155 cm**. Daha düşük minimum büyük parçayı, daha yüksek minimum küçük parçayı destekliyor. Boş bant kontrolünü yazılım üstleniyor. Ardışık üç boş bant ölçümünden sonra sistem yeni parçayı kabul ediyor.
+
+Sunumda raporlanan **birini dışarıda bırakma** değerlendirmesinde **19 parça kaydının 17’si doğru ayrıldı (%89,5)**. Ayrıca beş kontrol kaydının beşi doğru sınıflandırıldı. İlk denemedeki %64,6 üç sınıflı ölçüm pencerelerini, %89,5 ise iki boyut arasındaki geçiş kararlarını ölçüyor. İkinci sonuç, ayırıcının fiziksel görevini doğrudan değerlendiriyor.
+
+### Modelden servo hareketine
+
+Edge Impulse’tan dışa aktarılan çıkarım kütüphanesi PlatformIO yazılımına gömülü. ESP32, geçiş tamamlandığında `run_classifier()` çağrısıyla iki sınıfın skorunu kart üzerinde hesaplıyor. Büyük parçayı sola, küçük parçayı sağa gönderecek komutu **ilk algılama zamanıyla** birlikte sıraya alıyor. Böylece ölçüm için geçen 2 saniye, taşıma süresine ikinci kez eklenmiyor.
+
+Bu prototipte sensörden kapağa yolculuk yaklaşık **3 saniye** sürüyor. Kapak beklenen varıştan **300 ms önce** dönmeye başlıyor ve tek parça geçişinde varıştan **4 saniye sonra** düz konuma dönüyor. Arka arkaya gelen iki parça ters yön gerektirirse ve ilk parça için bekleme sürüyorsa yazılım seri monitöre uyarı yazıyor.
+
+[ONNX modeli](edge_ai/conveyor_event_size.onnx) · [ESP32 üzerinde çıkarım ve servo kontrolü](platformio/src/main.cpp) · [Ultrasonik ölçüm kayıtları](Training_Datas/)
 
 ## Fiziksel prototip
 
-![Bant, üst sensör köprüsü ve çıkış mekanizmasıyla kurulu prototip](Images/1.jpg)
+<p align="center">
+  <a href="Images/1.jpg"><img src="docs/media/prototip.png" width="340" alt="EchoSort prototipinin bant, sensör köprüsü ve ayırıcı kapağı"></a>
+</p>
 
 12 V adaptör, L298N üzerinden redüktörlü DC bant motorunu besler. LM2596 kontrol devresi için 5 V sağlar. ESP32 üzerinde ultrasonik tetikleme GPIO18'e, gerilim bölücüden gelen yankı sinyali GPIO19'a, servo kumandası GPIO25'e bağlıdır.
 
