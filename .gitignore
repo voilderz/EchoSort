@@ -1,0 +1,22 @@
+# Yerel video ve render çıktıları
+/Video/
+
+# Prototip fotoğrafı
+/Images/*
+!/Images/1.jpg
+
+# Teslim arşivi, dışa aktarma kopyaları ve ham CAD kitaplıkları
+/*.zip
+/output.pdf
+/libs/
+/datasheets/
+
+# Derleme, düzenleyici ve CAD oturum dosyaları
+.pio/
+.vscode/
+.history/
+*.kicad_prl
+*-backups/
+*.FCBak
+~*.lck
+__pycache__/

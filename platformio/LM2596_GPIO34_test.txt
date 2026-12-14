@@ -1,0 +1,24 @@
+#include <Arduino.h>
+
+constexpr uint8_t measurementPin = 34;
+constexpr float upperResistanceOhms = 2200.0f + 2200.0f;
+constexpr float lowerResistanceOhms = 1000.0f;
+constexpr float dividerRatio = 1.0f + upperResistanceOhms / lowerResistanceOhms;
+
+void setup() {
+    Serial.begin(115200);
+    analogSetPinAttenuation(measurementPin, ADC_11db);
+}
+
+void loop() {
+    constexpr unsigned sampleCount = 16;
+    uint32_t totalMillivolts = 0;
+    for (unsigned i = 0; i < sampleCount; ++i) {
+        totalMillivolts += analogReadMilliVolts(measurementPin);
+        delay(2);
+    }
+    const float pinMillivolts = static_cast<float>(totalMillivolts) / sampleCount;
+    const float outputVolts = pinMillivolts * dividerRatio / 1000.0f;
+    Serial.printf("GPIO34: %.0f mV | LM2596: %.2f V\n", pinMillivolts, outputVolts);
+    delay(500);
+}

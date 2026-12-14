@@ -1,0 +1,3662 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7f4b66ff-c938-402c-a960-e566e9a7fae9")
+	(paper "A4")
+	(title_block
+		(title "10. Proje - Ultrasonik konveyör bant")
+		(rev "1.0")
+		(company "Doğuş Üniversitesi")
+		(comment 1 "Modül bağlantı şeması")
+	)
+	(lib_symbols
+		(symbol "Konveyor:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Konveyor:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+		(symbol "Konveyor:DC022"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DC022"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DC022_0_1"
+				(rectangle
+					(start -13.97 6.35)
+					(end 13.97 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DC022_1_1"
+				(pin passive line
+					(at 16.51 -2.54 180)
+					(length 2.54)
+					(name "DC−"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "SLV"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 16.51 2.54 180)
+					(length 2.54)
+					(name "DC+"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "TIP"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:DC_Motor"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DC_Motor"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DC_Motor_0_1"
+				(rectangle
+					(start -12.7 6.35)
+					(end 12.7 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			(circle (center 1 0) (radius 4.1) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy -.9 -1.8) (xy -.9 1.8) (xy 1 -.45) (xy 2.9 1.8) (xy 2.9 -1.8)) (stroke (width 0.25) (type default)) (fill (type none))))
+			(symbol "DC_Motor_1_1"
+				(pin passive line
+					(at -15.24 2.54 0)
+					(length 2.54)
+					(name "M+"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -2.54 0)
+					(length 2.54)
+					(name "M−"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:ESP32_DevKit"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESP32_DevKit"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ESP32_DevKit_0_1"
+				(rectangle
+					(start -19.05 8.89)
+					(end 19.05 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ESP32_DevKit_1_1"
+				(pin output line
+					(at 21.59 5.08 180)
+					(length 2.54)
+					(name "GPIO18"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 21.59 0 180)
+					(length 2.54)
+					(name "GPIO19"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 21.59 -5.08 180)
+					(length 2.54)
+					(name "GPIO25"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -21.59 -3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -21.59 3.81 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "VIN"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:HCSR04"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "HCSR04"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HCSR04_0_1"
+				(rectangle
+					(start -15.24 10.16)
+					(end 15.24 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "HCSR04_1_1"
+				(pin power_in line
+					(at -17.78 7.62 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 2.54)
+					(name "TRIG"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 -2.54 0)
+					(length 2.54)
+					(name "ECHO"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -17.78 -7.62 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:Isikli_Anahtar"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Isikli_Anahtar"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Isikli_Anahtar_0_1"
+				(rectangle
+					(start -13.97 6.35)
+					(end 13.97 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			(circle (center -4 2.54) (radius 0.45) (stroke (width 0.25) (type default)) (fill (type none)))(circle (center 4 2.54) (radius 0.45) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy -10 2.54) (xy -4.45 2.54)) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy -3.55 2.54) (xy 3.85 5.1)) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy 4.45 2.54) (xy 10 2.54)) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy 7 2.54) (xy 7 -2.54) (xy 1.7 -2.54)) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy -7 -2.54) (xy -1.7 -2.54)) (stroke (width 0.25) (type default)) (fill (type none)))(circle (center 0 -2.54) (radius 1.7) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy -1.2 -1.34) (xy 1.2 -3.74)) (stroke (width 0.25) (type default)) (fill (type none)))(polyline (pts (xy 1.2 -1.34) (xy -1.2 -3.74)) (stroke (width 0.25) (type default)) (fill (type none))))
+			(symbol "Isikli_Anahtar_1_1"
+				(pin passive line
+					(at -16.51 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "+"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 16.51 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -16.51 -2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:L298N_Modul"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L298N_Modul"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L298N_Modul_0_1"
+				(rectangle
+					(start -19.05 11.43)
+					(end 19.05 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "L298N_Modul_1_1"
+				(pin power_out line
+					(at 21.59 -7.62 180)
+					(length 2.54)
+					(name "5V"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "5V"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -21.59 7.62 0)
+					(length 2.54)
+					(name "+12V"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "12V"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -21.59 2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -21.59 -2.54 0)
+					(length 2.54)
+					(name "IN1"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "IN1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -21.59 -7.62 0)
+					(length 2.54)
+					(name "IN2"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "IN2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 21.59 2.54 180)
+					(length 2.54)
+					(name "OUT1"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "OUT1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 21.59 -2.54 180)
+					(length 2.54)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "OUT2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:LM2596"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LM2596"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM2596_0_1"
+				(rectangle
+					(start -16.51 6.35)
+					(end 16.51 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM2596_1_1"
+				(pin passive line
+					(at -19.05 2.54 0)
+					(length 2.54)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "IN+"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -19.05 -2.54 0)
+					(length 2.54)
+					(name "IN−"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "IN-"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 19.05 2.54 180)
+					(length 2.54)
+					(name "OUT+"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "OUT+"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 19.05 -2.54 180)
+					(length 2.54)
+					(name "OUT−"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "OUT-"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:MG90S"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "M"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MG90S"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MG90S_0_1"
+				(rectangle
+					(start -17.78 8.89)
+					(end 17.78 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MG90S_1_1"
+				(pin passive line
+					(at -20.32 -5.08 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "GND"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 0 0)
+					(length 2.54)
+					(name "PWM"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "SIG"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -20.32 5.08 0)
+					(length 2.54)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "V+"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:Sigorta"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.7)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Sigorta"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Sigorta_0_1"
+				(rectangle
+					(start -3.81 1.27)
+					(end 3.81 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Sigorta_1_1"
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.15 1.15)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Konveyor:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1 kΩ"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -4.572 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+				(at -1.27 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PROD_ID" "RES-07856"
+				(at 0 -6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(polyline
+					(pts
+						(xy -2.286 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 0) (xy -1.143 -1.016) (xy -1.524 0) (xy -1.905 1.016) (xy -2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0) (xy 0.381 -1.016) (xy 0 0) (xy -0.381 1.016) (xy -0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.905 -1.016) (xy 1.524 0) (xy 1.143 1.016) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Adaptör 12 V DC / 3 A  ·  J1 anahtarlamalı ucu boş."
+		(exclude_from_sim no)
+		(at 15.24 55.88 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "18379c45-14d3-4df6-8bb3-db2b4cdc1901")
+	)
+	(text "DRV_5V: sürücünün yerel 5 V ucu."
+		(exclude_from_sim no)
+		(at 193.04 97.79 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "382ca53b-c726-4f5f-b8d0-163033d24543")
+	)
+	(text "Sabit yön bağlantısı (kanal A)"
+		(exclude_from_sim no)
+		(at 193.04 87.63 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "5415f322-b98f-49a1-b105-203bd4bb345d")
+	)
+	(text "Servo beslemesi  ·  PWM 50 Hz"
+		(exclude_from_sim no)
+		(at 177.8 151.638 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "b60601ae-5766-429a-bd89-03d389c837bf")
+	)
+	(text "IN1 yüksek, IN2 düşük. Kanal B boş."
+		(exclude_from_sim no)
+		(at 193.04 102.87 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2eebcd4-0188-475b-ba80-b74e3f954c8a")
+	)
+	(text "ECHO gerilim bölücüsü     5 V × (R2 + R3) / (R1 + R2 + R3) ≈ 3,33 V"
+		(exclude_from_sim no)
+		(at 14.732 178.054 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbf0ae1f-c1e8-48dd-a6a5-638a64ff474b")
+	)
+	(text "+5V hattı: ESP32 VIN, HC-SR04 ve servo beslemesi."
+		(exclude_from_sim no)
+		(at 175.26 52.578 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5cb8035-cfee-4b21-a2f3-e55d978da558")
+	)
+	(text "Bant motoru ve sürücü"
+		(exclude_from_sim no)
+		(at 12.7 68.58 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "e06bf0f2-f785-4ee5-8ada-c6155642f280")
+	)
+	(text "ESP32 kontrolü, ultrasonik ölçüm ve yön kapağı"
+		(exclude_from_sim no)
+		(at 12.7 119.38 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "e42113d3-8f52-4980-9de2-9d08f7b8dc9f")
+	)
+	(text "ENA ve 5V-EN köprüleri takılı."
+		(exclude_from_sim no)
+		(at 193.04 92.71 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8316f6a-7f8e-4e83-82ce-1a91c498ec3c")
+	)
+	(text "Besleme ve koruma"
+		(exclude_from_sim no)
+		(at 12.7 17.78 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7a8aa11-b4e1-4dce-b145-e98136ed3c73")
+	)
+	(junction
+		(at 60.96 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0aaffdc9-6b45-4616-a921-98a1e71976d7")
+	)
+	(wire
+		(pts
+			(xy 57.15 101.6) (xy 38.1 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003214a5-8b92-4035-b645-06d58d2f0e54")
+	)
+	(wire
+		(pts
+			(xy 193.04 138.43) (xy 193.04 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f25f8d-f3e6-4480-9935-f7293e964f09")
+	)
+	(wire
+		(pts
+			(xy 132.08 38.1) (xy 146.05 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "165c4e2d-6b09-4107-b552-2f7f92353a6e")
+	)
+	(wire
+		(pts
+			(xy 57.15 91.44) (xy 38.1 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25b742fd-b7af-4fde-bfbf-02b0dd7e9b57")
+	)
+	(wire
+		(pts
+			(xy 48.26 43.18) (xy 62.23 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "291b418d-2465-4bc8-ae42-0b475d528348")
+	)
+	(wire
+		(pts
+			(xy 100.33 91.44) (xy 147.32 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29781361-984d-4624-b388-0b3e45aa52d8")
+	)
+	(wire
+		(pts
+			(xy 193.04 147.32) (xy 212.09 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a3de3d0-f589-451d-8fdf-254046bc4736")
+	)
+	(wire
+		(pts
+			(xy 48.26 38.1) (xy 66.04 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d8b1e23-857d-401a-be80-c6abb192c51b")
+	)
+	(wire
+		(pts
+			(xy 193.04 137.16) (xy 212.09 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40cf0506-3fbc-45f6-b625-dd5677e24a53")
+	)
+	(wire
+		(pts
+			(xy 123.19 134.62) (xy 104.14 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4669995e-063c-4490-941c-b5cd09a10845")
+	)
+	(wire
+		(pts
+			(xy 57.15 86.36) (xy 38.1 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5677fed3-895c-44c6-8d77-9f7dd33f999b")
+	)
+	(wire
+		(pts
+			(xy 219.71 38.1) (xy 238.76 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf96518-73fb-413b-a780-22ea9d2b2107")
+	)
+	(wire
+		(pts
+			(xy 34.29 146.05) (xy 16.51 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61e6b8bf-077b-4005-b67f-d88d7d0d81ef")
+	)
+	(wire
+		(pts
+			(xy 60.96 170.18) (xy 60.96 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63aa9f35-cc13-4cfc-abca-d30de6352243")
+	)
+	(wire
+		(pts
+			(xy 123.19 139.7) (xy 104.14 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71f9ba96-9e02-4ad8-9a42-75c850ccdc25")
+	)
+	(wire
+		(pts
+			(xy 100.33 101.6) (xy 115.57 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73f31b5b-c58a-42e1-a118-027f3bcf4e67")
+	)
+	(polyline
+		(pts
+			(xy 12.7 69.85) (xy 280.67 69.85)
+		)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(uuid "80149776-75a8-44da-962f-b2ddd79d43fc")
+	)
+	(wire
+		(pts
+			(xy 57.15 96.52) (xy 38.1 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8218343c-fe2c-4196-91a6-0a538b8972f2")
+	)
+	(wire
+		(pts
+			(xy 181.61 43.18) (xy 167.64 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84a570d1-c629-4004-8c2d-ca2e1495a5f5")
+	)
+	(wire
+		(pts
+			(xy 219.71 43.18) (xy 238.76 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8913421a-616e-4295-8b28-6ab0ced1829b")
+	)
+	(wire
+		(pts
+			(xy 212.09 142.24) (xy 201.93 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "896f7865-564a-4daa-af05-1a60354f66bf")
+	)
+	(wire
+		(pts
+			(xy 193.04 146.05) (xy 193.04 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af7b4d1-b966-4b2d-a456-20cf0f192dea")
+	)
+	(wire
+		(pts
+			(xy 78.74 38.1) (xy 99.06 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d37dc17-2c1a-40f4-aa79-27928e8a742b")
+	)
+	(wire
+		(pts
+			(xy 99.06 43.18) (xy 86.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d920d82-cc0c-43fe-9009-8bc104e42a60")
+	)
+	(wire
+		(pts
+			(xy 119.38 170.18) (xy 102.87 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8071e7f-cfac-4cce-8f7a-c9088a99d96d")
+	)
+	(wire
+		(pts
+			(xy 34.29 138.43) (xy 16.51 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2516785-d722-49f8-b32b-c771efde72f3")
+	)
+	(wire
+		(pts
+			(xy 21.59 170.18) (xy 41.91 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7e4067c-e60c-4ebc-a443-f00ed3d68ee2")
+	)
+	(wire
+		(pts
+			(xy 77.47 147.32) (xy 95.25 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2221a69-aa39-4e87-be42-378543aa2034")
+	)
+	(polyline
+		(pts
+			(xy 12.7 120.65) (xy 280.67 120.65)
+		)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(uuid "d5f19be0-52d5-4ed8-8e84-b7af8064858d")
+	)
+	(polyline
+		(pts
+			(xy 12.7 19.05) (xy 280.67 19.05)
+		)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(uuid "df877112-f786-4fba-88cc-38c960efbf25")
+	)
+	(wire
+		(pts
+			(xy 123.19 144.78) (xy 104.14 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e91d8dd1-1857-4b6a-97a4-58df139268c3")
+	)
+	(wire
+		(pts
+			(xy 77.47 137.16) (xy 95.25 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f684bf4e-59f7-4970-8d0e-24791eeed47d")
+	)
+	(wire
+		(pts
+			(xy 100.33 96.52) (xy 147.32 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f85bb1ed-6f06-4ad8-98c1-e3f113da036b")
+	)
+	(wire
+		(pts
+			(xy 123.19 149.86) (xy 104.14 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa3e4d61-4f42-4cf3-a8b7-383650c813c7")
+	)
+	(wire
+		(pts
+			(xy 77.47 142.24) (xy 95.25 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd887b4c-4983-4482-9692-fb44b4d4dbb4")
+	)
+	(label "GND"
+		(at 86.36 43.18 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a46d033-2d16-455d-974c-5aad6399e801")
+	)
+	(label "GND"
+		(at 238.76 43.18 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "24d73479-2677-4ff5-b80c-8e190595c568")
+	)
+	(label "+5V"
+		(at 16.51 138.43 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "313f15b4-28e9-40b5-9b93-e076959326c1")
+	)
+	(label "ECHO_3V3"
+		(at 95.25 142.24 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "3d69b15d-359d-4583-8e9c-7c3fb86bd003")
+	)
+	(label "V12_SW"
+		(at 38.1 86.36 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "41d49de7-f14a-471a-89df-8af70f0ed10d")
+	)
+	(label "SERVO_PWM"
+		(at 95.25 147.32 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "445031e1-8787-4740-b371-557002774ddd")
+	)
+	(label "GND"
+		(at 119.38 170.18 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "47ac3363-fd32-487e-a413-aa6d7a84979e")
+	)
+	(label "GND"
+		(at 201.93 147.32 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b941e91-5ced-4b0f-b840-495d917a8ac4")
+	)
+	(label "V12_SW"
+		(at 165.1 38.1 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "5034a180-76b6-4885-8f3d-2164e76d72c2")
+	)
+	(label "GND"
+		(at 16.51 146.05 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "514bac83-5551-494f-b911-79f9281a7859")
+	)
+	(label "ECHO_3V3"
+		(at 60.96 160.02 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "60ea77dd-8646-4d63-937a-875dffef1574")
+	)
+	(label "+5V"
+		(at 104.14 134.62 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "70fec8eb-b58d-464d-8cb6-f9a6aa7a1063")
+	)
+	(label "ECHO_5V"
+		(at 21.59 170.18 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "77ef4f0b-056a-480c-b576-f481fd34e35c")
+	)
+	(label "+5V"
+		(at 201.93 137.16 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "8093775f-4265-4d49-a2a8-7219bfaf9a1a")
+	)
+	(label "GND"
+		(at 104.14 149.86 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "83b9b938-fabd-4f90-937f-fa520c6a4f84")
+	)
+	(label "GND"
+		(at 167.64 43.18 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c3cdcac-e92e-4e17-9907-cc5ead596e60")
+	)
+	(label "TRIG"
+		(at 95.25 137.16 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "9492d497-c842-4eb3-9fbf-078b00225024")
+	)
+	
+	(label "+5V"
+		(at 238.76 38.1 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "b24b294b-7809-4035-a3cb-d106a4120198")
+	)
+	(label "GND"
+		(at 38.1 101.6 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "bbfdf8bb-106d-43a3-9e61-0ae4471095fc")
+	)
+	(label "GND"
+		(at 38.1 91.44 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6acad31-25c3-463f-8128-2a3be3a587d2")
+	)
+	(label "DRV_5V"
+		(at 115.57 101.6 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "e49145a9-4b7f-4f9b-a1e7-d08d66c91a03")
+	)
+	(label "SERVO_PWM"
+		(at 201.93 142.24 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4bd4b14-a1d3-434c-b9fc-934f33b311be")
+	)
+	(label "GND"
+		(at 62.23 43.18 180)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1ac211c-a3f5-4546-b7d8-29dbba238b6b")
+	)
+	(label "ECHO_5V"
+		(at 104.14 144.78 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "f45df69b-4682-4cce-be23-e89ef055ff85")
+	)
+	(label "DRV_5V"
+		(at 38.1 96.52 0)
+		(effects
+			(font
+				(size 1.17 1.17)
+			)
+			(justify left bottom)
+		)
+		(uuid "fca348e4-2804-47fb-8cbf-55547a7a2c32")
+	)
+	(symbol
+		(lib_id "Konveyor:C_Polarized")
+		(at 193.04 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08b2e721-287c-405f-a3f4-d05b2dd5e46b")
+		(property "Reference" "C1"
+			(at 188.0 140.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1000 µF / 10 V"
+			(at 188.0 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 192.0748 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 193.04 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1217da5d-b236-4dbb-9e76-5aa61771bafd")
+		)
+		(pin "1"
+			(uuid "609f9e70-ef89-4d4a-88b6-6f88c14b939c")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:DC_Motor")
+		(at 162.56 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "099bf5bf-f168-46c3-89e5-5f7479ef1b62")
+		(property "Reference" "M1"
+			(at 162.56 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12 V · 120 dev/dk"
+			(at 162.56 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5a3adbe-8154-4035-a5e1-a690a2627c2f")
+		)
+		(pin "2"
+			(uuid "6f9afc9a-ae73-40d9-a5a9-891db53371ca")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "M1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:LM2596")
+		(at 200.66 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d585fc2-7c87-47ad-985f-8c321a5bb313")
+		(property "Reference" "U1"
+			(at 200.66 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM2596 · 5,0 V"
+			(at 200.66 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "IN+"
+			(uuid "3ca00da0-33ca-459d-96dd-02006d31689c")
+		)
+		(pin "IN-"
+			(uuid "2d636dc8-dd0f-409c-a7dc-df34cb21f29d")
+		)
+		(pin "OUT+"
+			(uuid "5952d44c-8504-4243-accc-a9b87d3a51c7")
+		)
+		(pin "OUT-"
+			(uuid "d58bf29f-858b-4852-9b6e-6f39dca75bd5")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:R")
+		(at 45.72 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "416dbd28-c6b0-403c-ac44-82be3a83648c")
+		(property "Reference" "R1"
+			(at 45.72 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 kΩ"
+			(at 45.72 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 174.752 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 31.75 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 45.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "RES-07856"
+			(at 45.72 177.038 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f961b8b9-ebac-448a-acf5-1fd23cbac9c1")
+		)
+		(pin "1"
+			(uuid "0f1d0f33-c839-4b59-baa0-eb2323659eb8")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:Isikli_Anahtar")
+		(at 115.57 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "506f98f2-50ab-4cb9-90b4-f75fbdaaed29")
+		(property "Reference" "SW1"
+			(at 115.57 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12 V LED’li anahtar"
+			(at 115.57 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "+"
+			(uuid "1c93f79b-312c-4f4d-9394-05eb20b1ab15")
+		)
+		(pin "GND"
+			(uuid "1be84407-ae7f-4e06-8bbf-768cf0f89b82")
+		)
+		(pin "A"
+			(uuid "214ec734-1c51-4dc7-ad11-8d26945bce92")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:R")
+		(at 76.2 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "746ddc38-39e8-4ab4-ab84-3966c44b1836")
+		(property "Reference" "R2"
+			(at 76.2 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 kΩ"
+			(at 76.2 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 174.752 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 39.37 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 76.2 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "RES-07856"
+			(at 76.2 177.038 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2e42c292-db53-4812-8d3f-f323df562a7d")
+		)
+		(pin "1"
+			(uuid "ec1610dd-b369-4fe0-aeba-518af29c7b7c")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:R")
+		(at 99.06 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74994be6-879e-4152-bf52-ef032558dac5")
+		(property "Reference" "R3"
+			(at 99.06 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 kΩ"
+			(at 99.06 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 174.752 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 46.99 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 99.06 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "RES-07856"
+			(at 99.06 177.038 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "40e50967-9a2b-4807-acf2-165efb47b6b6")
+		)
+		(pin "1"
+			(uuid "ff448eee-a6bb-4ae5-9c02-816b4813e299")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:DC022")
+		(at 31.75 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "880fb1d9-b5c4-4ade-9a0f-74f5373536b6")
+		(property "Reference" "J1"
+			(at 31.75 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DC-022 · 5,5 × 2,5 mm"
+			(at 31.75 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 31.75 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "TIP"
+			(uuid "6239b51e-4b24-47d8-9a84-01b684ba01cf")
+		)
+		(pin "SLV"
+			(uuid "c8dbff61-1e85-4f48-a2da-3d4c83b97525")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:MG90S")
+		(at 232.41 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bee918e2-3f7d-4ae5-9b04-8b4c603b57cb")
+		(property "Reference" "M2"
+			(at 232.41 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MG90S · 180°"
+			(at 232.41 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "V+"
+			(uuid "ee7802f4-1743-4544-94ec-a6b70a29dbb4")
+		)
+		(pin "SIG"
+			(uuid "ac40dad6-6ce1-4069-b67b-33cbed659ac3")
+		)
+		(pin "GND"
+			(uuid "4a5d3185-1d09-40c6-b5ce-eb70998cf0b3")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "M2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:HCSR04")
+		(at 140.97 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cba25a0c-fd30-4c75-b4f0-98af8838997b")
+		(property "Reference" "U4"
+			(at 140.97 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HC-SR04"
+			(at 140.97 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 140.97 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ae81bfd-604b-4335-89dd-34cd53b6dc05")
+		)
+		(pin "2"
+			(uuid "d296811e-7a30-4591-aace-bab65186a716")
+		)
+		(pin "3"
+			(uuid "1d86ee59-5229-470d-8fd9-73c8ac76bf20")
+		)
+		(pin "4"
+			(uuid "a2af15bb-7177-4a4a-8b41-04769e7aa301")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:L298N_Modul")
+		(at 78.74 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d30b6204-6359-4b44-a3ab-601d0d2bd1e4")
+		(property "Reference" "U2"
+			(at 78.74 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L298N · kanal A"
+			(at 78.74 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "12V"
+			(uuid "fa552ef2-5eb3-4f83-a97a-030d28e505fc")
+		)
+		(pin "GND"
+			(uuid "47a72846-5568-4087-a7cd-cf7ae9492b7c")
+		)
+		(pin "IN1"
+			(uuid "003d3dea-44ee-4ee5-bc8d-30f96c184d5d")
+		)
+		(pin "IN2"
+			(uuid "cae0822b-774a-4a19-88a8-e38b451a6e22")
+		)
+		(pin "OUT1"
+			(uuid "6a0128ec-4dca-469d-9028-b1e3a3fbf1b1")
+		)
+		(pin "OUT2"
+			(uuid "1e72a310-a062-416f-85b5-91a6c8cab3e6")
+		)
+		(pin "5V"
+			(uuid "8b14d2c5-5333-46c7-a7e1-52ec4c636f84")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:ESP32_DevKit")
+		(at 55.88 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ebce05d1-2ad0-4395-b2f5-655f5e7b8f96")
+		(property "Reference" "U3"
+			(at 55.88 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP32 DevKit V1"
+			(at 55.88 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "VIN"
+			(uuid "788780a7-c7cc-4598-bdc5-64d90c9b50b2")
+		)
+		(pin "GND"
+			(uuid "e1642999-3d57-474a-b52f-23a0dd92c57b")
+		)
+		(pin "18"
+			(uuid "996e84ef-a287-4c68-9df6-a6b79c2add43")
+		)
+		(pin "19"
+			(uuid "6e24afce-115f-4b6d-b936-a4b272f6e9fe")
+		)
+		(pin "25"
+			(uuid "3fd815d4-3d51-4f04-9895-87545526da4f")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Konveyor:Sigorta")
+		(at 72.39 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f37ec3f8-2424-4bd0-807f-440678dba2d8")
+		(property "Reference" "F1"
+			(at 72.39 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3 A"
+			(at 72.39 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 72.39 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d534ebad-1cbc-4a5c-bec9-61c24a82b1ba")
+		)
+		(pin "2"
+			(uuid "d7a0656d-e633-4e76-8154-82dae7f71699")
+		)
+		(instances
+			(project "KiCAD"
+				(path "/7f4b66ff-c938-402c-a960-e566e9a7fae9"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 146.05 38.1) (xy 181.61 38.1)) (stroke (width 0) (type default)) (uuid "add02786-3918-49d9-ba54-10fa2a817899"))
+	(junction (at 146.05 38.1) (diameter 0) (color 0 0 0 0) (uuid "e2eb05dd-1a50-43de-a386-6e693476911d"))
+	(symbol (lib_id "Konveyor:PWR_FLAG") (at 146.05 38.1 0) (unit 1)
+ (in_bom no) (on_board no) (uuid "1621eb5b-3e64-4498-874a-655c559b72f6")
+ (property "Reference" "#FLG01" (at 146.05 34.29 0) (hide yes) (effects (font (size 1.27 1.27))))
+ (property "Value" "PWR_FLAG" (at 146.05 33.02 0) (effects (font (size 1.1 1.1))))
+ (pin "1" (uuid "6ca2624a-5114-48e8-b97d-7c27b7b665aa"))
+ (instances (project "KiCAD" (path "/7f4b66ff-c938-402c-a960-e566e9a7fae9" (reference "#FLG01") (unit 1)))))
+	(wire (pts (xy 49.53 170.18) (xy 60.96 170.18)) (stroke (width 0) (type default)) (uuid "99470bc3-ecee-452d-a5a7-e88ceee664d5"))
+	(wire (pts (xy 60.96 170.18) (xy 72.39 170.18)) (stroke (width 0) (type default)) (uuid "acca05ae-12d5-4b0f-8d48-a5701673435c"))
+	(wire (pts (xy 80.01 170.18) (xy 95.25 170.18)) (stroke (width 0) (type default)) (uuid "88930449-101f-413a-b469-f5cc675b16e4"))
+	(wire (pts (xy 95.25 137.16) (xy 99.06 137.16)) (stroke (width 0) (type default)) (uuid "ebd2cf0f-bd00-4908-b06e-b8662dd96ff7"))
+	(wire (pts (xy 99.06 137.16) (xy 99.06 139.7)) (stroke (width 0) (type default)) (uuid "969b3463-faba-4739-bcfb-d244941c8e7e"))
+	(wire (pts (xy 99.06 139.7) (xy 104.14 139.7)) (stroke (width 0) (type default)) (uuid "1d07b435-1f4a-420e-8519-7b20c9b722d6"))
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
