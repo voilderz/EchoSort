@@ -41,7 +41,7 @@ Bu prototipte sensörden kapağa yolculuk yaklaşık **3 saniye** sürüyor. Kap
 ## Fiziksel prototip
 
 <p align="center">
-  <a href="Images/1.jpg"><img src="docs/media/prototip.png" width="340" alt="EchoSort prototipinin bant, sensör köprüsü ve ayırıcı kapağı"></a>
+  <a href="docs/media/prototip.png"><img src="docs/media/prototip.png" width="340" alt="EchoSort prototipinin bant, sensör köprüsü ve ayırıcı kapağı"></a>
 </p>
 
 12 V adaptör, L298N üzerinden redüktörlü DC bant motorunu besler. LM2596 kontrol devresi için 5 V sağlar. ESP32 üzerinde ultrasonik tetikleme GPIO18'e, gerilim bölücüden gelen yankı sinyali GPIO19'a, servo kumandası GPIO25'e bağlıdır.
